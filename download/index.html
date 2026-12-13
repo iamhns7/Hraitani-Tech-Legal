@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تنزيل التطبيق — الحريتاني للاتصالات | Alhraitani Tech</title>
+  <meta name="description" content="Download the Alhraitani Tech app for Android.">
+  <style>
+    :root {
+      --primary: #144995;
+      --text: #1a1a1a;
+      --muted: #5f6368;
+      --soft: #eef3fb;
+      --line: #dfe3ea;
+      --bg: #ffffff;
+      --warn: #fff6e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #6e9be8;
+        --text: #f1f3f4;
+        --muted: #a8adb4;
+        --soft: #17223a;
+        --line: #2d3442;
+        --bg: #0d1117;
+        --warn: #2a2214;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
+      line-height: 1.75;
+    }
+    header {
+      background: #144995;
+      color: #fff;
+      padding: 32px 20px 22px;
+      text-align: center;
+    }
+    header svg { width: 76px; height: auto; display: block; margin: 0 auto 12px; }
+    header h1 { margin: 0 0 4px; font-size: 1.4rem; }
+    header p { margin: 0; opacity: 0.9; font-size: 0.98rem; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    nav button {
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      background: transparent;
+      color: #fff;
+      border-radius: 999px;
+      padding: 6px 16px;
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    nav button[aria-pressed="true"] { background: #fff; color: #144995; border-color: #fff; }
+    main { max-width: 560px; margin: 0 auto; padding: 24px 20px 40px; }
+    .download {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 16px;
+      border-radius: 14px;
+    }
+    .download:active { opacity: 0.85; }
+    .meta { text-align: center; color: var(--muted); font-size: 0.9rem; margin: 10px 0 0; }
+    h2 { color: var(--primary); font-size: 1.1rem; margin: 32px 0 8px; }
+    ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: step; }
+    ol.steps li {
+      counter-increment: step;
+      position: relative;
+      padding-inline-start: 44px;
+      margin: 14px 0;
+    }
+    ol.steps li::before {
+      content: counter(step);
+      position: absolute;
+      inset-inline-start: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--soft);
+      color: var(--primary);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .box { background: var(--soft); border-radius: 12px; padding: 14px 18px; margin: 12px 0; }
+    .box.warn { background: var(--warn); }
+    .box p { margin: 0; }
+    .box p + p { margin-top: 8px; }
+    a { color: var(--primary); }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding: 0 20px 32px; }
+    footer a { margin: 0 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <svg viewBox="309 97 623 557" aria-hidden="true"><path fill="#ffffff" fill-rule="evenodd" d="M332.0 473.3 L331.0 472.9 L330.3 471.9 L326.9 463.3 L324.9 456.3 L324.2 455.0 L319.3 436.3 L316.6 423.0 L313.5 402.0 L313.4 397.7 L312.7 391.0 L312.6 360.3 L314.7 336.7 L315.4 335.0 L315.5 332.0 L317.5 320.3 L320.3 306.9 L324.5 291.7 L328.3 280.3 L334.4 264.3 L344.0 244.0 L349.0 235.0 L354.9 225.7 L355.5 224.3 L365.7 209.7 L376.3 195.8 L379.0 193.1 L386.5 184.3 L396.7 173.7 L410.0 161.8 L416.3 156.4 L422.2 152.0 L423.6 151.3 L432.0 145.2 L440.3 139.7 L460.2 128.3 L463.0 127.2 L472.3 122.4 L484.3 117.2 L487.0 116.4 L488.3 115.6 L503.3 110.6 L504.3 109.9 L507.3 109.2 L510.3 108.1 L530.7 103.1 L538.0 102.0 L541.0 101.0 L543.3 101.2 L543.8 102.3 L543.7 158.7 L543.6 162.7 L543.2 163.7 L541.3 164.8 L534.7 166.3 L520.3 170.6 L501.7 177.5 L488.1 184.0 L482.1 187.3 L471.7 193.6 L462.0 200.1 L460.8 201.3 L456.3 204.4 L444.7 214.2 L429.0 230.0 L426.7 233.0 L424.3 235.3 L423.3 237.0 L420.2 240.3 L409.1 256.3 L404.3 264.3 L397.9 276.3 L392.3 288.3 L388.9 296.7 L384.1 311.3 L383.5 312.3 L379.7 326.7 L377.8 336.3 L375.8 349.7 L374.7 367.0 L374.8 383.0 L375.5 388.3 L375.8 396.0 L378.0 411.7 L380.7 425.3 L383.5 435.7 L383.5 437.0 L382.0 438.6 L366.0 448.2 L352.0 457.7 L342.7 464.7 L332.8 473.0 L332.0 473.3Z M607.0 343.4 L605.0 343.5 L604.3 343.0 L604.0 337.7 L604.1 184.7 L603.8 102.7 L604.3 101.3 L605.3 101.0 L617.3 103.2 L644.0 110.6 L663.3 116.9 L665.3 118.3 L665.6 120.0 L665.6 327.7 L665.0 328.6 L663.3 329.4 L645.0 333.5 L633.3 336.5 L629.0 337.3 L612.7 341.6 L607.0 343.4Z M832.0 320.4 L824.7 320.3 L817.7 319.5 L808.7 319.4 L802.3 318.9 L774.7 319.4 L773.3 319.1 L772.7 318.6 L770.1 312.0 L767.7 304.3 L761.0 288.3 L753.0 272.3 L752.1 271.3 L743.3 256.3 L740.7 253.1 L739.6 251.0 L727.3 234.8 L718.2 224.3 L707.0 213.4 L695.3 203.5 L692.0 201.2 L690.7 199.5 L690.4 133.0 L690.5 132.0 L691.0 131.3 L691.7 131.0 L692.7 131.2 L708.3 140.4 L714.4 144.7 L719.0 147.4 L720.3 148.8 L722.0 149.7 L723.7 151.3 L727.3 153.9 L728.3 155.0 L730.7 156.5 L734.0 159.5 L735.4 160.3 L744.7 168.3 L751.1 174.3 L752.0 175.6 L753.1 176.3 L759.3 182.3 L760.2 183.7 L761.3 184.5 L764.8 188.7 L767.3 191.1 L773.5 198.3 L775.8 201.7 L779.4 206.0 L785.5 214.3 L797.0 232.3 L803.6 244.0 L811.4 259.3 L819.7 278.0 L823.9 288.3 L825.9 295.3 L829.1 304.3 L832.8 318.3 L832.9 319.7 L832.0 320.4Z M483.3 386.0 L482.3 385.6 L481.9 384.3 L481.9 255.7 L482.2 254.0 L482.7 253.2 L485.3 250.8 L493.8 244.0 L502.3 238.3 L510.3 233.8 L518.3 229.6 L533.7 223.0 L541.0 221.0 L543.0 221.1 L543.6 221.7 L543.7 222.3 L543.8 351.0 L543.7 359.0 L543.4 361.7 L542.7 362.4 L535.7 365.2 L528.3 367.6 L506.7 375.9 L505.0 376.9 L496.3 380.5 L495.3 381.2 L488.3 383.9 L487.0 384.8 L483.3 386.0Z M607.7 649.7 L604.7 649.7 L604.0 649.1 L603.8 648.3 L603.9 589.0 L604.3 587.5 L605.1 587.0 L607.0 586.8 L608.3 586.2 L615.7 584.8 L618.3 583.9 L626.3 582.1 L628.3 581.3 L631.0 580.7 L632.7 579.8 L639.0 578.0 L640.3 577.2 L649.3 574.0 L663.3 567.4 L669.0 564.4 L679.7 558.2 L689.4 551.7 L700.0 543.6 L706.7 538.1 L722.4 522.3 L728.9 514.7 L739.7 500.7 L751.5 481.7 L757.0 471.3 L766.2 450.3 L771.4 434.3 L774.7 421.3 L777.5 407.0 L778.7 399.0 L779.1 392.7 L779.6 391.0 L779.8 384.7 L780.6 375.0 L780.6 356.0 L780.5 353.0 L780.0 352.0 L778.7 351.9 L775.3 352.9 L768.3 354.3 L759.3 357.0 L752.0 358.8 L728.7 365.8 L727.3 366.5 L717.3 369.5 L699.1 376.0 L688.3 380.2 L687.0 381.0 L671.3 387.6 L666.7 389.7 L666.0 390.3 L665.6 391.7 L665.6 503.3 L663.7 505.2 L657.2 509.7 L649.7 514.2 L633.7 522.0 L618.8 527.7 L608.7 530.6 L607.3 531.3 L605.0 531.3 L603.9 530.3 L604.0 433.0 L603.9 420.0 L603.7 419.2 L603.0 418.9 L602.3 419.2 L599.3 421.1 L592.3 424.2 L589.3 426.0 L586.7 427.1 L570.0 435.9 L548.4 448.3 L544.3 451.2 L543.9 452.3 L543.8 454.7 L543.8 639.0 L543.7 647.7 L543.5 649.0 L543.0 649.7 L538.7 649.1 L528.7 647.1 L527.0 646.4 L512.7 643.0 L511.3 642.4 L497.3 638.3 L480.3 632.1 L470.0 627.5 L456.3 620.9 L446.3 615.3 L432.3 606.6 L414.8 594.0 L404.7 585.4 L392.3 574.0 L378.6 559.3 L369.3 548.1 L364.0 541.0 L355.3 528.3 L354.3 527.3 L354.0 526.0 L354.2 524.7 L358.0 521.0 L366.0 512.3 L367.3 511.4 L374.6 504.0 L381.8 498.0 L392.3 488.6 L393.8 487.7 L405.0 478.5 L424.3 464.1 L425.7 463.5 L427.4 462.0 L439.3 454.2 L442.3 451.9 L470.0 435.0 L478.3 430.2 L504.3 416.4 L525.7 406.1 L527.3 405.6 L528.7 404.7 L535.3 402.1 L540.0 399.8 L543.3 398.7 L551.3 395.2 L552.7 394.3 L567.3 388.8 L576.3 385.0 L620.3 369.3 L623.0 368.9 L627.7 367.1 L639.3 363.8 L648.3 360.8 L655.0 359.2 L656.3 358.6 L665.7 356.4 L675.1 353.7 L690.0 350.3 L693.3 349.2 L712.3 345.2 L719.3 344.0 L733.3 341.2 L756.3 337.4 L781.3 334.4 L794.0 333.3 L800.3 332.4 L807.0 332.2 L808.7 331.7 L815.3 331.5 L824.7 330.5 L839.0 330.0 L840.7 329.6 L849.0 329.5 L879.0 329.5 L887.0 329.7 L896.7 330.5 L903.0 330.5 L904.7 331.0 L921.7 332.7 L927.3 333.9 L927.4 334.3 L927.0 334.5 L924.7 334.7 L904.7 334.8 L899.0 335.7 L888.7 335.9 L881.3 336.8 L876.3 336.9 L871.0 337.7 L864.7 337.8 L863.0 338.3 L848.7 339.7 L847.0 340.2 L840.7 340.9 L839.0 341.5 L837.0 341.5 L836.3 341.9 L835.9 343.0 L836.0 351.0 L836.9 360.7 L837.0 393.7 L836.1 400.7 L835.9 407.0 L835.4 408.7 L835.0 415.0 L834.5 416.7 L834.0 423.0 L833.3 424.7 L831.8 433.7 L828.0 450.7 L824.4 463.0 L820.6 474.0 L818.7 479.0 L817.9 480.3 L815.5 487.3 L814.8 488.3 L810.2 499.0 L804.2 511.0 L803.2 512.3 L799.6 519.3 L791.7 532.1 L785.5 541.0 L784.2 542.3 L783.6 543.7 L776.2 553.3 L774.7 554.8 L771.5 559.0 L766.0 565.4 L748.0 583.3 L740.3 589.8 L738.5 591.0 L727.7 599.8 L713.7 609.6 L703.9 615.7 L689.7 623.4 L679.7 628.2 L665.7 634.2 L651.3 639.4 L645.4 641.0 L639.0 643.2 L632.7 644.5 L631.0 645.1 L624.7 646.4 L623.0 647.0 L618.0 648.1 L608.7 649.3 L607.7 649.7Z M482.6 566.0 L483.0 562.0 L482.9 494.3 L482.8 490.0 L482.6 489.3 L482.0 489.1 L475.5 493.0 L458.3 505.8 L457.0 507.3 L454.7 508.9 L442.9 518.7 L435.7 525.8 L432.3 528.3 L431.6 529.7 L432.2 531.0 L436.7 534.8 L440.3 538.4 L450.7 546.5 L458.0 551.9 L463.0 555.1 L464.3 556.3 L465.7 556.8 L478.7 564.8 L481.7 566.3 L482.6 566.0Z"/></svg>
+    <h1 data-t="name"></h1>
+    <p data-t="tagline"></p>
+    <nav aria-label="Language">
+      <button type="button" data-set-lang="ar" aria-pressed="true">العربية</button>
+      <button type="button" data-set-lang="tr" aria-pressed="false">Türkçe</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Always the newest file: GitHub serves the latest release's asset under this fixed link -->
+    <a class="download" id="download"
+       href="https://github.com/iamhns7/Hraitani-Tech-Legal/releases/latest/download/alhraitani.apk"
+       data-t="button"></a>
+    <p class="meta" id="meta" data-t="requires"></p>
+
+    <h2 data-t="howTitle"></h2>
+    <ol class="steps">
+      <li data-t="step1"></li>
+      <li data-t="step2"></li>
+      <li data-t="step3"></li>
+      <li data-t="step4"></li>
+    </ol>
+
+    <h2 data-t="updatesTitle"></h2>
+    <div class="box">
+      <p data-t="updates1"></p>
+      <p data-t="updates2"></p>
+    </div>
+
+    <div class="box warn">
+      <p data-t="play"></p>
+    </div>
+  </main>
+
+  <footer>
+    <a href="../" data-t="privacy"></a> ·
+    <a href="https://wa.me/963951350962" data-t="contact"></a>
+  </footer>
+
+  <script>
+    const REPO = 'iamhns7/Hraitani-Tech-Legal';
+
+    const text = {
+      ar: {
+        dir: 'rtl',
+        name: 'الحريتاني للاتصالات',
+        tagline: 'تطبيق المحل للأندرويد',
+        button: 'نزّل التطبيق ⬇',
+        requires: 'أندرويد 7 أو أحدث',
+        version: (v, mb) => `الإصدار ${v} · ${mb} ميغابايت · أندرويد 7 أو أحدث`,
+        howTitle: 'طريقة التثبيت',
+        step1: 'اضغط «نزّل التطبيق» وانتظر حتى ينتهي التنزيل.',
+        step2: 'افتح الملف من الإشعارات أو من مجلد التنزيلات.',
+        step3: 'إذا ظهرت رسالة «لا يُسمح بالتثبيت من هذا المصدر»، اضغط «الإعدادات» وفعّل «السماح من هذا المصدر»، ثم ارجع.',
+        step4: 'إذا ظهر تحذير Google Play Protect، اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال». التطبيق آمن، والتحذير يظهر لأي تطبيق من خارج المتجر.',
+        updatesTitle: 'التحديثات',
+        updates1: 'أغلب التحديثات تصل تلقائياً عند فتح التطبيق، بدون أي تنزيل.',
+        updates2: 'إذا احتجت نسخة جديدة، نزّلها من هذه الصفحة وثبّتها فوق القديمة مباشرة. لا تحذف التطبيق، وبياناتك تبقى كما هي.',
+        play: 'إذا كنت قد ثبّتّ التطبيق من Google Play، فلا تحتاج هذه الصفحة. ولا يمكن التبديل بين النسختين إلا بحذف التطبيق أولاً.',
+        privacy: 'سياسة الخصوصية',
+        contact: 'تواصل معنا (واتساب)',
+      },
+      tr: {
+        dir: 'ltr',
+        name: 'Alhraitani İletişim',
+        tagline: 'Mağazanın Android uygulaması',
+        button: 'Uygulamayı indir ⬇',
+        requires: 'Android 7 veya üzeri',
+        version: (v, mb) => `Sürüm ${v} · ${mb} MB · Android 7 veya üzeri`,
+        howTitle: 'Nasıl kurulur?',
+        step1: '"Uygulamayı indir" düğmesine dokunun ve indirmenin bitmesini bekleyin.',
+        step2: 'Dosyayı bildirimlerden veya İndirilenler klasöründen açın.',
+        step3: '"Bu kaynaktan yüklemeye izin verilmiyor" mesajı çıkarsa "Ayarlar"a dokunun, "Bu kaynaktan izin ver"i açın ve geri dönün.',
+        step4: 'Google Play Protect uyarısı çıkarsa "Diğer ayrıntılar" ve ardından "Yine de yükle"ye dokunun. Uygulama güvenlidir; bu uyarı mağaza dışındaki her uygulamada görünür.',
+        updatesTitle: 'Güncellemeler',
+        updates1: 'Güncellemelerin çoğu, uygulamayı açtığınızda hiçbir şey indirmeden otomatik olarak gelir.',
+        updates2: 'Yeni bir sürüm gerekirse bu sayfadan indirip eskisinin üzerine kurun. Uygulamayı silmeyin; verileriniz korunur.',
+        play: 'Uygulamayı Google Play\'den kurduysanız bu sayfaya ihtiyacınız yok. İki sürüm arasında geçiş yalnızca uygulamayı önce silerek yapılabilir.',
+        privacy: 'Gizlilik politikası',
+        contact: 'Bize ulaşın (WhatsApp)',
+      },
+      en: {
+        dir: 'ltr',
+        name: 'Alhraitani Tech',
+        tagline: 'The shop app for Android',
+        button: 'Download the app ⬇',
+        requires: 'Android 7 or newer',
+        version: (v, mb) => `Version ${v} · ${mb} MB · Android 7 or newer`,
+        howTitle: 'How to install',
+        step1: 'Tap "Download the app" and wait for the download to finish.',
+        step2: 'Open the file from the notification or the Downloads folder.',
+        step3: 'If you see "Not allowed to install from this source", tap "Settings", turn on "Allow from this source" and go back.',
+        step4: 'If Google Play Protect shows a warning, tap "More details" and then "Install anyway". The app is safe; the warning appears for any app from outside the store.',
+        updatesTitle: 'Updates',
+        updates1: 'Most updates arrive automatically when you open the app, with nothing to download.',
+        updates2: 'If a new version is needed, download it from this page and install it over the old one. Do not delete the app; your data stays.',
+        play: 'If you installed the app from Google Play, you do not need this page. Switching between the two versions is only possible by deleting the app first.',
+        privacy: 'Privacy policy',
+        contact: 'Contact us (WhatsApp)',
+      },
+    };
+
+    let release = null; // { version, mb } once GitHub answers
+
+    function setLang(lang) {
+      if (!text[lang]) lang = 'ar';
+      const t = text[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+      document.querySelectorAll('[data-t]').forEach((el) => {
+        if (typeof t[el.dataset.t] === 'string') el.textContent = t[el.dataset.t];
+      });
+      if (release) document.getElementById('meta').textContent = t.version(release.version, release.mb);
+      document.querySelectorAll('[data-set-lang]').forEach((b) =>
+        b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
+      current = lang;
+    }
+
+    let current = 'ar';
+    document.querySelectorAll('[data-set-lang]').forEach((b) =>
+      b.addEventListener('click', () => setLang(b.dataset.setLang)));
+    const hash = location.hash.slice(1);
+    // Most customers read Arabic, so Arabic is the default unless the phone is in Turkish
+    setLang(hash || ((navigator.language || '').startsWith('tr') ? 'tr' : 'ar'));
+
+    // Version and size of the newest release; if GitHub can't be reached, the page still works
+    fetch(`https://api.github.com/repos/${REPO}/releases/latest`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((data) => {
+        const apk = (data.assets || []).find((a) => a.name.endsWith('.apk'));
+        if (!apk) return;
+        release = {
+          version: data.tag_name.replace(/^v/, ''),
+          mb: (apk.size / 1024 / 1024).toFixed(1),
+        };
+        setLang(current);
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
